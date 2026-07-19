@@ -48,3 +48,5 @@ rad.json
 #Test results file
 TestResults.xml
 >>>>>>> a98da2da59d147713235415b7ed3cf7b14d5321c
+.env
+.gitignore
